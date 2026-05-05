@@ -1,0 +1,11 @@
+.hero {
+  background: url("transcom_hero_bg.png") center/cover no-repeat;
+}
+
+#services {
+  background: url("transcom_services_bg.png") center/cover no-repeat;
+}
+
+#contact {
+  background: url("transcom_contact_bg.png") center/cover no-repeat;
+}
